@@ -4,8 +4,6 @@ A small, readable data-engineering pipeline: **API -> clean -> DuckDB (SQL)
 -> dashboard-ready marts**, with validation, tests, Docker and a DVC pipeline
 definition. Data: Open-Meteo archive API, daily Paris weather 2023-2024.
 
-![Temperature trend](reports/figures/temperature_trend.png)
-
 ## Results
 - 731 daily rows loaded (2023-01-01 to 2024-12-31), zero missing days.
 - 324 rainy days (>= 1 mm); hottest day 2024-08-12 at 35.7 C;

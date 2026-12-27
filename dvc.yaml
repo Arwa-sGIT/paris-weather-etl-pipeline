@@ -1,0 +1,12 @@
+stages:
+  extract_transform_load:
+    cmd: python src/pipeline.py
+    deps:
+      - src/pipeline.py
+    outs:
+      - data/processed/daily_weather.csv
+      - data/processed/monthly_weather_mart.csv
+      - data/processed/seasonal_weather_mart.csv
+    metrics:
+      - reports/run_summary.json:
+          cache: false

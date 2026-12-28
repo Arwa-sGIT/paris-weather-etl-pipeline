@@ -10,6 +10,8 @@ definition. Data: Open-Meteo archive API, daily Paris weather 2023-2024.
   wettest month August 2024.
 - Marts: `monthly_weather_mart.csv`, `seasonal_weather_mart.csv`.
 
+![Temperature trend](reports/figures/temperature_trend.png)
+
 ## Pipeline stages
 1. **Extract** (`extract`): download raw JSON, keep it untouched.
 2. **Transform** (`transform` + `validate`): tidy types, derived columns,

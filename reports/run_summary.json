@@ -1,0 +1,11 @@
+{
+  "rows_loaded": 731,
+  "period": [
+    "2023-01-01",
+    "2024-12-31"
+  ],
+  "rainy_days": 324,
+  "hottest_day": "2024-08-12",
+  "max_temp_c": 35.7,
+  "wettest_month": "2024-08-01"
+}
